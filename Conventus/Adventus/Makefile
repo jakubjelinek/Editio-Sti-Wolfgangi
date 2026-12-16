@@ -384,7 +384,7 @@ SCORES = $(addprefix ant-,almaredemptoris-dominican almaredemptoris-solesmes \
 			  dapacemdomine diesdominisicutfur egovoxclamantis sacerdosetpontifex \
 			  dominusregnavit sanctadeigenetrixvirgo ioannesautem oculituisanctadeigenetrix \
 			  iuxtaestsalus hocesttestimonium cumessetdesponsatamater deusadiuvatme \
-			  vigilateitaque eccemitto) \
+			  vigilateitaque eccemitto miseruntiudaei) \
 	 $(addprefix hym-TeLucis-,adventus) \
 	 $(patsubst %,hym-%-hiemalis,AEternaCaeli AlesDiei CaeliDeus ImmenseCaeli LucisCreator \
 				     LuxEcce MagnaeDeus NoxEtTenebrae OLuxBeata SplendorPaternae \
